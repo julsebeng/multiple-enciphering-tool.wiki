@@ -8,7 +8,7 @@
 6. Test cases, test cases, test cases!
 
 ## Meeting Notes:
-* Iteration 1:
+* **Iteration 1:**
    * Heavy emphasis on the library - we want to have this done by iteration 2.
    * Mobile and CLI development should be at a point where they are testable with the cipher.
    * We should implement the library as early as possible.
@@ -18,3 +18,4 @@
 * We will write tests alongside code.
 * We will perform unit tests using some IDE (either Eclipse or NetBeans) for the library.
 * We will do command-line testing as well, via I/O redirection.
+* We will work with our own files when creating standalone elements of the library so we aren't all editing the same source files at once. 
