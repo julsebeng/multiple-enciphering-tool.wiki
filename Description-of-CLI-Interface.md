@@ -2,11 +2,11 @@ Labyrinthine CLI will be implemented as 2 thin clients to library procedures wit
 ***
 Example 1, use the cipher sequence stored in red.cyph (in local directory) to encode standard input and print to standard output (which are both redirected)
 
-    lb-app -f red.cyph encode < input.txt > out.txt
+    java lb-app -f red.cyph encode < input.txt > out.txt
 
 Example 2, use the cipher sequence stored in blue.cyph, a file in the cipher sequence library directory, to decode text stored in file input.txt (loaded explicitly) and print to standard output.
 
-    lb-app -F blue.cyph -i input.txt dec
+    java lb-app -F blue.cyph -i input.txt dec
 
 
 ##lb-app specification of basic options
