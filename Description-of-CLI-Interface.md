@@ -1,4 +1,4 @@
-Labyrinthine CLI will be implemented as 2 thin clients to library procedures with the following behaviors, and matching the following examples
+Labyrinthine CLI will be implemented as 2 thin clients to library procedures with the following behaviors, and matching the following examples. The Java interpreter must be invoked with `java` for the code to execute. 
 ***
 Example 1, use the cipher sequence stored in red.cyph (in local directory) to encode standard input and print to standard output (which are both redirected)
 
