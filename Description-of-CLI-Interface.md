@@ -9,7 +9,7 @@ Example 2, use the cipher sequence stored in blue.cyph, a file in the cipher seq
     java lb_app -F blue.cyph -i input.txt dec
 
 
-##lb-app specification of basic options
+##lb_app specification of basic options
 
     lb_app enc(ode) | dec(ode)
            -i <input_file>
