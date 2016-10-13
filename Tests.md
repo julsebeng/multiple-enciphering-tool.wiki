@@ -5,6 +5,7 @@ Just a page to keep track of tests to run.
 * Run on both Windows and Unix environments. 
 * Make sure cipher library exists - if it's not present, should throw an error and gracefully exit.
 * Mix and match the order of flags - the order _shouldn't_ matter.
+* Case should not matter for any argument _except_ for flags.
 * Test paths being passed in: valid, invalid, links, valid read/write permissions, relative/absolute, no input in
 file, etc.
 * Validate input given from stdin.
