@@ -4,7 +4,7 @@ Just a page to keep track of tests to run.
 ##CLI Tests
 * Run on both Windows and Unix environments. 
    * Testing file permissions **might not work the same way on Windows** - make sure `canRead()` and `canWrite()` aren't always returning `true`.
-   * Relative paths might behave differently on Windows.
+   * Paths might behave differently on Windows.
 * Make sure cipher library exists - if it's not present, should throw an error and gracefully exit.
 * Mix and match the order of flags - the order _shouldn't_ matter.
 * Case should not matter for any argument _except_ for flags.
