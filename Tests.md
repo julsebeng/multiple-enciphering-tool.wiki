@@ -3,6 +3,7 @@ Just a page to keep track of tests to run.
 ***
 ##CLI Tests
 * Run on both Windows and Unix environments. 
+* Make sure cipher library exists - if it's not present, should throw an error and gracefully exit.
 * Mix and match the order of flags - the order _shouldn't_ matter.
 * Test paths being passed in: valid, invalid, links, valid read/write permissions, relative/absolute, no input in
 file, etc.
