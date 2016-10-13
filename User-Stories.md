@@ -1,5 +1,8 @@
 ##Core Library
-* 
+* As a developer, I can add a new Cipher to the system.
+* As a developer, I can load and save CipherSequence from and to disk respectively.
+* As a developer, I can form new CipherSequences programmatically
+* As a developer, I can edit existing CipherSequences programmatically
 
 ##Command Line Interface
 * As a user, I can use the CLI to encipher a message on disk using a chosen cipher sequence.
