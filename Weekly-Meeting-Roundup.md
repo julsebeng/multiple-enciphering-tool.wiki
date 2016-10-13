@@ -1,5 +1,9 @@
-# 10/06/16
-## What To Do This Week:
+Meetings are every Thursday, 6:30P - 7:30P in Strozier (exact study room varies due to availability).
+
+***
+
+## 10/06/16
+### What To Do This Week:
 1. ~~GitHub Accounts~~
 2. Read the Milestone 3 document
 3. Install Android Studio
