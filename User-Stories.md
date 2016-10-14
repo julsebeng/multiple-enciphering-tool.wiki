@@ -3,6 +3,7 @@
 * As a developer, I can load and save CipherSequence from and to disk respectively.
 * As a developer, I can form new CipherSequences programmatically
 * As a developer, I can edit existing CipherSequences programmatically
+* As a developer, I have access to helper class(es) that help me manage cipher file collections, which aid in quick construction of new apps using this library.
 
 ##Command Line Interface
 * As a user, I can use the CLI to encipher a message on disk using a chosen cipher sequence.
