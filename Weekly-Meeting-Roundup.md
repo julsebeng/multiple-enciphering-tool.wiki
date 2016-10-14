@@ -1,4 +1,4 @@
-Meetings are every Thursday, 6:30P - 7:30P in Strozier (exact study room varies due to availability).
+1. Meetings are every Thursday, 6:30P - 7:30P in Strozier (exact study room varies due to availability).
 
 ***
 
@@ -25,18 +25,17 @@ Meetings are every Thursday, 6:30P - 7:30P in Strozier (exact study room varies 
 * We will work with our own files when creating standalone elements of the library so we aren't all editing the same source files at once. 
 
 ## 10/13/16 Meeting Notes:
-* We discussed the Sprint Backlog
+* We discussed the Sprint Backlog  
     ** We are going to be focussing on user stories. They will be added to the wiki as people come up with them.
-* We covered documenting bugs
-    ** Document bugs on the wiki as you find them. 
-    ** If you fix a bug note this and what you did to fix it. 
-* The Core has been making strong progress
-    ** Connection with the library seems to be the main thing awaiting implementation.
-* As of the meeting there are 3 ciphers in the library
-    ** We are going to be focussing on adding as much to this as possible, as many ciphers as we can.
-* The CLI is making strong progress
-    ** Several flags and options are already tested and functional. 
-* We need to make sure that Acceptance Tests are added to the Readme as they are created
-* We also discussed the requirements for Milestone 3 and how we are preparing for our meeting (Tuesday 10/18/2016)
-* Milestone 3 will be due the following evening, we need to ensure that this everything is submitted through Blackboard
-
+* We covered documenting bugs  
+    ** Document bugs on the wiki as you find them.   
+    ** If you fix a bug note this and what you did to fix it.   
+* The Core has been making strong progress  
+    ** Connection with the library seems to be the main thing awaiting implementation.  
+* As of the meeting there are 3 ciphers in the library  
+    ** We are going to be focussing on adding as much to this as possible, as many ciphers as we can.  
+* The CLI is making strong progress  
+    ** Several flags and options are already tested and functional.   
+* We need to make sure that Acceptance Tests are added to the Readme as they are created  
+* We also discussed the requirements for Milestone 3 and how we are preparing for our meeting (Tuesday 10/18/2016)  
+* Milestone 3 will be due the following evening, we need to ensure that this everything is submitted through Blackboard  
