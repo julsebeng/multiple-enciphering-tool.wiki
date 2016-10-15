@@ -26,3 +26,40 @@ Each meeting we will decide on which user stories to work on, and what tasks mus
 | If library doesn't exist, handle that | N          |
 | CLI must properly default to a location, OS-independently | N          |
 | Encode/decode should work exactly the same as with the default library location | N          |
+
+-
+#Android
+
+####As a user, I can load text files and encipher and decipher messages.
+
+| Tasks | Completed? |
+|---|---|
+| Implement file system access activity | N |
+| Implement cipher activity | N |
+
+####As a user, I can send and receive enciphered messages from other users.
+
+| Tasks | Completed? |
+|---|---|
+| Implement encipher/decipher activities | Y |
+| Implement cipher activity | N |
+| TBD, email? chat? | N |
+
+####As a user, I can decipher messages sent to me.
+
+| Tasks | Completed? |
+|---|---|
+| Possibly access SMS? TBD | N |
+| Implement file system access activity | N |
+
+####As a user, I can arrange my own cipher sequences to use with my messages.
+
+| Tasks | Completed? |
+|---|---|
+| Implement cipher activity | N |
+
+####As a user, I can exchange my cipher sequences with other people, or use theirs.
+
+| Tasks | Completed? |
+|---|---|
+| Implement cipher activity | N |
