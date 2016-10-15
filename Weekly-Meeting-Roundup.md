@@ -5,11 +5,11 @@
 ## 10/06/16
 ### What To Do This Week:
 1. ~~GitHub Accounts~~
-2. Read the Milestone 3 document
-3. Install Android Studio
-4. Learn Java
-5. Research and implement a cipher
-6. Test cases, test cases, test cases!
+2. ~~Read the Milestone 3 document~~
+3. ~~Install Android Studio~~
+4. ~~Learn Java~~
+5. Research and implement a cipher **(There's always room for another cipher!)**
+6. Test cases, test cases, test cases! **(The testing never ends!)**
 
 ## Meeting Notes:
 * **Iteration 1:**
