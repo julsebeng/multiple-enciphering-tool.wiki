@@ -14,6 +14,8 @@
 * As a developer, I can user the CLI to easily and programmatically interact with the core library without having to work directly with it.
 
 ##Android App
-* As a user, I can encipher and decipher messages via a GUI.
+* As a user, I can load text files and encipher and decipher messages.
 * As a user, I can send and receive enciphered messages from other users.
-* As a user, I can decipher messages sent to me. 
+* As a user, I can decipher messages sent to me.
+* As a user, I can arrange my own cipher sequences to use with my messages.
+* As a user, I can exchange my cipher sequences with other people, or use theirs.
