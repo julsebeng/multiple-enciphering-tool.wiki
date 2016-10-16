@@ -34,15 +34,17 @@ Each meeting we will decide on which user stories to work on, and what tasks mus
 
 | Tasks | Completed? |
 |---|---|
-| Implement file system access activity | N |
-| Implement cipher activity | N |
+| Implement file system access functionality | N |
+| Incorporate enciphering library | N |
+| Implement cipher activity | Y |
 
 ####As a user, I can send and receive enciphered messages from other users.
 
 | Tasks | Completed? |
 |---|---|
 | Implement encipher/decipher activities | Y |
-| Implement cipher activity | N |
+| Implement cipher activity | Y |
+| Incorporate enciphering library | N |
 | TBD, email? chat? | N |
 
 ####As a user, I can decipher messages sent to me.
@@ -50,16 +52,17 @@ Each meeting we will decide on which user stories to work on, and what tasks mus
 | Tasks | Completed? |
 |---|---|
 | Possibly access SMS? TBD | N |
-| Implement file system access activity | N |
+| Incorporate enciphering library | N |
+| Implement file system access functionality | N |
 
 ####As a user, I can arrange my own cipher sequences to use with my messages.
 
 | Tasks | Completed? |
 |---|---|
-| Implement cipher activity | N |
+| Implement cipher activity | Partly, still need to output to .cyph file |
 
 ####As a user, I can exchange my cipher sequences with other people, or use theirs.
 
 | Tasks | Completed? |
 |---|---|
-| Implement cipher activity | N |
+| Implement cipher activity | Same as above |
