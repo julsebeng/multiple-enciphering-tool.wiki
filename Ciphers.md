@@ -19,3 +19,8 @@ Generalization of Rot13, but allows for any integer value instead of 13.  Note: 
 
 ####Substitution
 The classic newspaper puzzle, one letter is mapped to another is a seemingly random pattern, ex. a->g, b->z, c->k, etc.  Current implementation operates on alphabetic characters only, preserves capitalization (upper and lower case have same mapping rules) and simply echos all other input.
+
+***
+
+####XOR
+A simple XOR cipher that is a type of additive cypher. A string of text can by encrypted by applying the bitwise XOR operator to every character using that given key. To decrypt the output, merely reapplying the XOR function with the key will remove the cipher.
