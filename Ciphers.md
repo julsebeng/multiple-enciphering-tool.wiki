@@ -24,3 +24,7 @@ The classic newspaper puzzle, one letter is mapped to another is a seemingly ran
 
 ####XOR
 A simple XOR cipher that is a type of additive cypher. A string of text can by encrypted by applying the bitwise XOR operator to every character using that given key. To decrypt the output, merely reapplying the XOR function with the key will remove the cipher.
+
+***
+####Vigenère
+Using a 26x26 table with (A,A) at the top left and (Z,Z) at bottom right. Take a keyword and repeat it until it is the same length as the message to encrypt. Columns correspond to the original message, rows to the key. The letter identified by the intersection becomes the encrypted version. To decrypt, take keyword and compare to the cipher text, reverse engineering the message.
