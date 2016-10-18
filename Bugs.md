@@ -8,3 +8,4 @@ Document any bugs here, no matter how mundane.
 *10/17/2016*
 * ~~Broke Cipher.toString() during cleanup and refactoring, arguments wouldn't print after Cipher names~~
 * Fixed BookCipher encoding algorithm, and decode algorithm seems to work, but has issues with file and in/output encoding consistency
+* ~~Fixed bugs in CipherSequence and Cipher tests, mainly use of == for comparing strings instead of str.equals(str2), and misconceptions on Arrays.toString(arr) output format [item1, item2], not [item1 item2]~~
