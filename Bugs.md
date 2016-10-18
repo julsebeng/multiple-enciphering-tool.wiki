@@ -17,5 +17,5 @@ Document any bugs here, no matter how mundane.
 * Input redirection isn't working properly with `lb_app`, it's throwing exception "Error: could not obtain console for standard I/O".
 * ~~Off by one error in decrypt loop in CipherSequence, making last first cipher fail to run.  Undetected before due to use of DummyCipher in tests~~
 * ~~Bug in `lb_app.java` where specified output file was not being written to.~~
-* CLI might want to append a newline when outputting to standard out.
+* ~~CLI might want to append a newline when outputting to standard out.~~
 * Warnings when using the 0-parameter constructor in `CipherSequence` need to be redirected to stderr so it doesn't affect output to stdout.
