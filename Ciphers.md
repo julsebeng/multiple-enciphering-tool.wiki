@@ -27,4 +27,4 @@ A simple XOR cipher that is a type of additive cypher. A string of text can by e
 
 ***
 ####Vigenère
-Using a 26x26 table with (A,A) at the top left and (Z,Z) at bottom right. Take a keyword and repeat it until it is the same length as the message to encrypt. Columns correspond to the original message, rows to the key. The letter identified by the intersection becomes the encrypted version. To decrypt, take keyword and compare to the cipher text, reverse engineering the message.
+Using a 26x26 alphabetic table with (A,A) at the top left and (Z,Z) at bottom right. Take a keyword and repeat it until it is the same length as the message to encrypt. Columns correspond to the original message, rows to the key. The letter identified by the intersection becomes the encrypted version. To decrypt, take keyword and compare to the cipher text, reverse engineering the message.
