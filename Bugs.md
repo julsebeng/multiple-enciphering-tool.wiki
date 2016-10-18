@@ -16,3 +16,4 @@ Document any bugs here, no matter how mundane.
 *10/18/16*
 * Input redirection isn't working properly with `lb_app`, it's throwing exception "Error: could not obtain console for standard I/O".
 * ~~Off by one error in decrypt loop in CipherSequence, making last first cipher fail to run.  Undetected before due to use of DummyCipher in tests~~
+* ~~Bug in `lb_app.java` where specified output file was not being written to.~~
