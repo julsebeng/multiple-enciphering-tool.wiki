@@ -9,6 +9,7 @@ Each meeting we will decide on which user stories to work on, and what tasks mus
 
 
 ***
+#CLI
 >As a user, I can use the CLI to encipher a message on disk using a chosen cipher sequence.
 
 | Tasks | Completed? |
@@ -18,7 +19,7 @@ Each meeting we will decide on which user stories to work on, and what tasks mus
 | Correctly read in a disk file, and correctly output to disk | Y          |  
 
 -
-#CLI
+
 >As a user, I can explicitly change the location of the library file.
 
 | Tasks | Completed? |
