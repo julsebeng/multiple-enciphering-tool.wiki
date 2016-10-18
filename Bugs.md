@@ -9,3 +9,4 @@ Document any bugs here, no matter how mundane.
 * ~~Broke Cipher.toString() during cleanup and refactoring, arguments wouldn't print after Cipher names~~
 * Fixed BookCipher encoding algorithm, and decode algorithm seems to work, but has issues with file and in/output encoding consistency
 * ~~Fixed bugs in CipherSequence and Cipher tests, mainly use of == for comparing strings instead of str.equals(str2), and misconceptions on Arrays.toString(arr) output format [item1, item2], not [item1 item2]~~
+* Rot13 and RotN work fine independently (see CipherTest), but fail to decrypt properly when in a CipherSequence (see CipherSequenceTest).  In particular Rot13 is exactly 13 off, which either means an extra encrypt was performed or a decrypt wasn't performed 
