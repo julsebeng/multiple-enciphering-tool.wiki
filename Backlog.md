@@ -13,9 +13,9 @@ Each meeting we will decide on which user stories to work on, and what tasks mus
 
 | Tasks | Completed? |
 |-------|------------|
-| Tie CLI to library | N          |
-| Make test cipher sequence | N          |
-| Correctly read in a disk file, and correctly output to disk | N          |  
+| Tie CLI to library | Y          |
+| Make test cipher sequence | Y          |
+| Correctly read in a disk file, and correctly output to disk | Y          |  
 
 -
 
