@@ -18,7 +18,7 @@ Each meeting we will decide on which user stories to work on, and what tasks mus
 | Correctly read in a disk file, and correctly output to disk | Y          |  
 
 -
-
+#CLI
 >As a user, I can explicitly change the location of the library file.
 
 | Tasks | Completed? |
