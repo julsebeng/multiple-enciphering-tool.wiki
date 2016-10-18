@@ -2,5 +2,9 @@ Document any bugs here, no matter how mundane.
 
 *Errors from before 10/13/2016*
 * ~~Changed name field of Cipher from "protected static" to "protected", which had all Cipher classes sharing the same variable~~
-* Inserting capital letters into SubstitutionCipher encoding and decoding hashtables had key and values backwards.
+* ~~Inserting capital letters into SubstitutionCipher encoding and decoding hashtables had key and values backwards.~~
 * ~~There are uncaught exceptions inside of the CipherSequence class.~~
+
+*10/17/2016*
+* ~~Broke Cipher.toString() during cleanup and refactoring, arguments wouldn't print after Cipher names~~
+* Fixed BookCipher encoding algorithm, and decode algorithm seems to work, but has issues with file and in/output encoding consistency
