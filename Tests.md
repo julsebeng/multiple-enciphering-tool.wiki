@@ -14,3 +14,4 @@ file, etc.
 * Make sure the text given is encoded in a way that the chosen cipher can work on (i.e. a UTF-8 file given but an ASCII-only cipher chosen).
 * Test with existing and nonexisting output files - if it doesn't exist the program should create it with proper permissions.
 * Library tests - if the library file doesn't exist at all, should it be created automatically? Does the library exist?
+* Test with relative paths.
