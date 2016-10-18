@@ -6,11 +6,11 @@
 * As a developer, I have access to helper class(es) that help me manage cipher file collections, which aid in quick construction of new apps using this library.
 
 ##Command Line Interface
-* As a user, I can use the CLI to encipher a message on disk using a chosen cipher sequence.
-* As a user, I can encipher/decipher a message through output redirection.
+* ~~As a user, I can use the CLI to encipher a message on disk using a chosen cipher sequence.~~
+* ~~As a user, I can encipher/decipher a message through output redirection.~~
 * As a user, I can encipher a message interactively via standard input.
 * As a user, I can use the admin CLI tool to add, remove, and copy ciphers from the cipher library.
-* As a user, I can explicitly change the location of the library file.
+* As a user, I can explicitly change the location of the library directory.
 * As a developer, I can user the CLI to easily and programmatically interact with the core library without having to work directly with it.
 
 ##Android App
