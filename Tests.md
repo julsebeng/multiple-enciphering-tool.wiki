@@ -33,11 +33,14 @@ reading “Pick Cyphers”
 * Given: The user is working with an open Labyrinthine open to its home screen
 * When: The user selects the Decrypt message button
 * Then: The user will be taken to a new page with a text box to type a message and a button underneath reading “Pick Cyphers”
+
 ************************************************************
+
 * Description: There should be a page after selecting encrypt or decrypt that gives the user the option of typing a message or entering a text file
 * Given: The user is on the home page of Labyrinthine
 * When: The user selects either “Encrypt” or “Decrypt” buttons 
 * Then: A new page will appear offering the user a choice of either entering the message in a text box manually or by entering a text file to be encrypted/decrypted
+
 *************************************************************
 
 * Description: The pick cyphers page should be after the encrypt and decrypt pages and should change the orientation of the app
