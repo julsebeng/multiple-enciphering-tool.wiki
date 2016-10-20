@@ -19,41 +19,41 @@ file, etc.
 ***
 Android App UI Tests
 * Description: The android app should open to a page with two button choices
-*Given: An android mobile device with Labyrinthine loaded onto it
-*When: The user opens the app
-*Then: The app will display a page with two button choices: Encrypt message and Decrypt message
+* Given: An android mobile device with Labyrinthine loaded onto it
+* When: The user opens the app
+* Then: The app will display a page with two button choices: Encrypt message and Decrypt message
 
-*Description: The encryption page should offer a place to type a message and a button to pick cyphers
-*Given: The user is working with an open Labyrinthine open to its home screen
-*When: The user selects the Encrypt message button
-*Then:  The user will be taken to new page with a text box to type a message and a button underneath
+* Description: The encryption page should offer a place to type a message and a button to pick cyphers
+* Given: The user is working with an open Labyrinthine open to its home screen
+* When: The user selects the Encrypt message button
+* Then:  The user will be taken to new page with a text box to type a message and a button underneath
 reading “Pick Cyphers”
 
-*Description: The decryption page should offer a place to input a message and a button to pick cyphers
-*Given: The user is working with an open Labyrinthine open to its home screen
-*When: The user selects the Decrypt message button
-*Then: The user will be taken to a new page with a text box to type a message and a button underneath reading “Pick Cyphers”
+* Description: The decryption page should offer a place to input a message and a button to pick cyphers
+* Given: The user is working with an open Labyrinthine open to its home screen
+* When: The user selects the Decrypt message button
+* Then: The user will be taken to a new page with a text box to type a message and a button underneath reading “Pick Cyphers”
 ************************************************************
-*Description: There should be a page after selecting encrypt or decrypt that gives the user the option of typing a message or entering a text file
-*Given: The user is on the home page of Labyrinthine
-*When: The user selects either “Encrypt” or “Decrypt” buttons 
-*Then: A new page will appear offering the user a choice of either entering the message in a text box manually or by entering a text file to be encrypted/decrypted
+* Description: There should be a page after selecting encrypt or decrypt that gives the user the option of typing a message or entering a text file
+* Given: The user is on the home page of Labyrinthine
+* When: The user selects either “Encrypt” or “Decrypt” buttons 
+* Then: A new page will appear offering the user a choice of either entering the message in a text box manually or by entering a text file to be encrypted/decrypted
 *************************************************************
 
-*Description: The pick cyphers page should be after the encrypt and decrypt pages and should change the orientation of the app
-*Given: The Labyrinthine app is open and a message has either been typed into the text box or a text file has been loaded into the app either on the Encryption or Decryption page
-*When: The user selects the “Pick Cyphers” button
-*Then: A new page should appear. The page should turn the device to landscape mode. The page should be split down the middle with the left panel having a list of cyphers to choose from and the right have a list of cyphers chosen and the order chosen
+* Description: The pick cyphers page should be after the encrypt and decrypt pages and should change the orientation of the app
+* Given: The Labyrinthine app is open and a message has either been typed into the text box or a text file has been loaded into the app either on the Encryption or Decryption page
+* When: The user selects the “Pick Cyphers” button
+* Then: A new page should appear. The page should turn the device to landscape mode. The page should be split down the middle with the left panel having a list of cyphers to choose from and the right have a list of cyphers chosen and the order chosen
 
 
-*Description: As the user selects cyphers to use, a list of the chosen cyphers should appear. If a cypher from chosen cyphers list is selected, it should be removed
-*Given: The Labyrinthine app is open and has a message already loaded into it. The user is on the Pick Cyphers page
-*When: The user selects a cypher from the Cypher List (left side)
-*Then: The Chosen Cyphers (right side) should be appended with the selected cypher
-*When: The user selects a cypher from the Chosen Cyphers (right side)
-*Then: The selected cypher from the Chosen Cyphers (right side) should be removed from the list
+* Description: As the user selects cyphers to use, a list of the chosen cyphers should appear. If a cypher from chosen cyphers list is selected, it should be removed
+* Given: The Labyrinthine app is open and has a message already loaded into it. The user is on the Pick Cyphers page
+* When: The user selects a cypher from the Cypher List (left side)
+* Then: The Chosen Cyphers (right side) should be appended with the selected cypher
+* When: The user selects a cypher from the Chosen Cyphers (right side)
+* Then: The selected cypher from the Chosen Cyphers (right side) should be removed from the list
 
-*Description: After the user has selected all the cyphers he/she wishes to use, the finish button will take the user to the output page with their encrypted or decrypted message
-*Given: The Labyrinthine app is open to the Pick Cyphers page and has a message and a Chosen Cypher list loaded into it
-*When: The user selects the “finish” button located on the left side of the screen
-*Then: The user will be taken to the output page where the encrypted or decrypted message will be displayed.
+* Description: After the user has selected all the cyphers he/she wishes to use, the finish button will take the user to the output page with their encrypted or decrypted message
+* Given: The Labyrinthine app is open to the Pick Cyphers page and has a message and a Chosen Cypher list loaded into it
+* When: The user selects the “finish” button located on the left side of the screen
+* Then: The user will be taken to the output page where the encrypted or decrypted message will be displayed.
