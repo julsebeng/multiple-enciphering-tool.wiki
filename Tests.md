@@ -17,17 +17,21 @@ file, etc.
 * Test with relative paths.
 
 ***
-Android App UI Tests
+##Android App UI Tests
 * Description: The android app should open to a page with two button choices
 * Given: An android mobile device with Labyrinthine loaded onto it
 * When: The user opens the app
 * Then: The app will display a page with two button choices: Encrypt message and Decrypt message
+
+************************************************************
 
 * Description: The encryption page should offer a place to type a message and a button to pick cyphers
 * Given: The user is working with an open Labyrinthine open to its home screen
 * When: The user selects the Encrypt message button
 * Then:  The user will be taken to new page with a text box to type a message and a button underneath
 reading “Pick Cyphers”
+
+************************************************************
 
 * Description: The decryption page should offer a place to input a message and a button to pick cyphers
 * Given: The user is working with an open Labyrinthine open to its home screen
@@ -48,6 +52,7 @@ reading “Pick Cyphers”
 * When: The user selects the “Pick Cyphers” button
 * Then: A new page should appear. The page should turn the device to landscape mode. The page should be split down the middle with the left panel having a list of cyphers to choose from and the right have a list of cyphers chosen and the order chosen
 
+************************************************************
 
 * Description: As the user selects cyphers to use, a list of the chosen cyphers should appear. If a cypher from chosen cyphers list is selected, it should be removed
 * Given: The Labyrinthine app is open and has a message already loaded into it. The user is on the Pick Cyphers page
@@ -55,6 +60,8 @@ reading “Pick Cyphers”
 * Then: The Chosen Cyphers (right side) should be appended with the selected cypher
 * When: The user selects a cypher from the Chosen Cyphers (right side)
 * Then: The selected cypher from the Chosen Cyphers (right side) should be removed from the list
+
+************************************************************
 
 * Description: After the user has selected all the cyphers he/she wishes to use, the finish button will take the user to the output page with their encrypted or decrypted message
 * Given: The Labyrinthine app is open to the Pick Cyphers page and has a message and a Chosen Cypher list loaded into it
