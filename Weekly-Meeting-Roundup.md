@@ -39,3 +39,21 @@
 * We need to make sure that Acceptance Tests are added to the Readme as they are created  
 * We also discussed the requirements for Milestone 3 and how we are preparing for our meeting (Tuesday 10/18/2016)  
 * Milestone 3 will be due the following evening, we need to ensure that this everything is submitted through Blackboard  
+
+## 10/20/16 Meeting Notes: 
+* We discussed preparation for Milestone 4 including:
+    * Refactoring
+    * Finalizing the CLI and Library
+        * We need to ensure that the library is fully tested and all ciphers are working as expected
+        * Final testing of the CLI needs to be completed
+* Android App:
+    * Develop an exploratory prototype that consists of a field and a save button, which saves the entered text to a file on the device
+    * Develop an exploratory prototype which opens a file and displays the text from the file
+    * Exploratory prototype than will handle messaging capabilities of the final app
+        * We will need to determine what the easiest way to accomplish this will be 
+    * Automated testing (mainly tapping/clicking) for the app needs to be developed
+* The 4 PAIR Teams will each be focussing on one of the following:
+    1. Refactoring
+    2. Testing
+    3. Messaging
+    4. Android App
