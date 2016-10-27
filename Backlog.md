@@ -52,7 +52,7 @@ Each meeting we will decide on which user stories to work on, and what tasks mus
 
 | Tasks | Completed? |
 |---|---|
-| Possibly access SMS? TBD | N |
+| Core chat system in place | Y |
 | Incorporate enciphering library | N |
 | Implement file system access functionality | N |
 
