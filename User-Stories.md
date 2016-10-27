@@ -19,3 +19,8 @@
 * As a user, I can decipher messages sent to me.
 * As a user, I can arrange my own cipher sequences to use with my messages.
 * As a user, I can exchange my cipher sequences with other people, or use theirs.
+* As a user, I can log in to my Labyrinthine account.
+* As a user, I can send a receive messages.
+* As a user, I can have multiple chats running at once.
+* As a user, I can receive push notifications for my chats.
+* As a user, I can browse the filesystem of my device.
