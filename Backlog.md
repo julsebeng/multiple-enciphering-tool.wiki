@@ -67,3 +67,11 @@ Each meeting we will decide on which user stories to work on, and what tasks mus
 | Tasks | Completed? |
 |---|---|
 | Implement cipher activity | Same as above |
+
+####As a user, I can send a receive messages.
+| Tasks | Completed? |
+|---|---|
+| Text can be pulled from a TextView | Y |
+| Messages can be sent from the device | Y |
+| Messages can be received from the server | Y |
+| Messages from the server can be displayed on the device | Y |
