@@ -69,24 +69,25 @@ reading “Pick Cyphers”
 * Then: The user will be taken to the output page where the encrypted or decrypted message will be displayed.
 
 ***
-##Android App UI Tests
+##Cipher Tests
 
-*Description: A cipher should encrypt or decrypt text 
-*Given: English ascii text in a file
-*When: The cipher is called upon (to encrypt or decrypt)
-*Then: It should be reversable, without issue, regardless of how many times the process is repeated.
-
-************************************************************
-
-*Description: A cipher should encrypt numbers and letters of varying cases
-*Given: Ascii text consisting of letters and numbers in any order
-*When: The cipher is called upon
-*Then: The decryption should preserve case and formatting
+* Description: A cipher should encrypt or decrypt text 
+* Given: English ascii text in a file
+* When: The cipher is called upon (to encrypt or decrypt)
+* Then: It should be reversable, without issue, regardless of how many times the process is repeated.
 
 ************************************************************
-*Description: The Rot 13 cipher should be function the same as the Rot N cipher where N=13
-*Given: The same text file
-*When: Both are called upon
-*Then: Output should look the same, encrypted or decrypted
+
+* Description: A cipher should encrypt numbers and letters of varying cases
+* Given: Ascii text consisting of letters and numbers in any order
+
+* When: The cipher is called upon
+* Then: The decryption should preserve case and formatting
+
+************************************************************
+* Description: The Rot 13 cipher should be function the same as the Rot N cipher where N=13
+* Given: The same text file
+* When: Both are called upon
+* Then: Output should look the same, encrypted or decrypted
 
 ************************************************************
