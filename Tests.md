@@ -80,7 +80,6 @@ reading “Pick Cyphers”
 
 * Description: A cipher should encrypt numbers and letters of varying cases
 * Given: Ascii text consisting of letters and numbers in any order
-
 * When: The cipher is called upon
 * Then: The decryption should preserve case and formatting
 
