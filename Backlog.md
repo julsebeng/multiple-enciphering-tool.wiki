@@ -75,3 +75,27 @@ Each meeting we will decide on which user stories to work on, and what tasks mus
 | Messages can be sent from the device | Y |
 | Messages can be received from the server | Y |
 | Messages from the server can be displayed on the device | Y |
+
+
+####As a user, I can create a new Labyrinthine account.
+| Tasks | Completed? |
+|-------|------------|
+| Create login Activity | Y          |
+| If user doesn't exist, prompt to create a new account| N          |
+| When a new account is created, that user should be logged in automatically | N |
+
+####As a user, I can log in to my Labyrinthine account.
+
+| Tasks | Completed? |
+|-------|------------|
+| Create login Activity| Y          |
+| Attempt to log user in when the app starts | N          |
+| tell the user they've entered incorrect credentials   | N |
+
+####As a user, I can have multiple chats running at once.
+
+| Tasks | Completed? |
+|-------|------------|
+| Create Navigation Drawer with an embedded ListView to hold chats | N          |
+| Run a query to populate chats a user is in | N          |
+| When the user clicks a chat, close the drawer and load different messages | N |
