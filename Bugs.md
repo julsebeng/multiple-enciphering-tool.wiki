@@ -19,3 +19,6 @@ Document any bugs here, no matter how mundane.
 * ~~Bug in `lb_app.java` where specified output file was not being written to.~~
 * ~~CLI might want to append a newline when outputting to standard out.~~
 * Warnings when using the 0-parameter constructor in `CipherSequence` need to be redirected to stderr so it doesn't affect output to stdout.
+
+*11/7/16*
+* Message refresh in Android app constantly pulls focus to the newest item in the message list (makes it impossible to scroll up very far).
