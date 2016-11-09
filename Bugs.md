@@ -20,5 +20,11 @@ Document any bugs here, no matter how mundane.
 * ~~CLI might want to append a newline when outputting to standard out.~~
 * Warnings when using the 0-parameter constructor in `CipherSequence` need to be redirected to stderr so it doesn't affect output to stdout.
 
+*~10/27/16*
+* ~~Broke all code depending on Cipher classes in the core library, fixed by adding "cipher." to instantiating string.~~
+
+*~11/3/16
+* ~~Fixed a few incorrect tests that were using == to compare strings.~~
+
 *11/7/16*
 * Message refresh in Android app constantly pulls focus to the newest item in the message list (makes it impossible to scroll up very far).
