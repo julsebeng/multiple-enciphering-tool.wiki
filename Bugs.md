@@ -23,10 +23,10 @@ Document any bugs here, no matter how mundane.
 *~10/27/16*
 * ~~Broke all code depending on Cipher classes in the core library, fixed by adding "cipher." to instantiating string.~~
 
-*~11/3/16
+*~11/3/16*
 * ~~Fixed a few incorrect tests that were using == to compare strings.~~
 
-*11/6/16
+*11/6/16*
 * ~~BookCipher triple generation broken, later fixed but still generated incorrect output.  Now appears 100% functional (thank you Joseph)~~
 
 *11/7/16*
