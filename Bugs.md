@@ -7,7 +7,7 @@ Document any bugs here, no matter how mundane.
 
 *10/17/2016*
 * ~~Broke Cipher.toString() during cleanup and refactoring, arguments wouldn't print after Cipher names~~
-* Fixed BookCipher encoding algorithm, and decode algorithm seems to work, but has issues with file and in/output encoding consistency
+* ~~Fixed BookCipher encoding algorithm, and decode algorithm seems to work, but has issues with file and in/output encoding consistency~~  INCORRECT, actually fixed on 11/6/16
 * ~~Fixed bugs in CipherSequence and Cipher tests, mainly use of == for comparing strings instead of str.equals(str2), and misconceptions on Arrays.toString(arr) output format [item1, item2], not [item1 item2]~~
 * ~~Rot13 and RotN work fine independently (see CipherTest), but fail to decrypt properly when in a CipherSequence (see CipherSequenceTest).~~  Resulted from an error found on 10/18/2016
 
@@ -25,6 +25,9 @@ Document any bugs here, no matter how mundane.
 
 *~11/3/16
 * ~~Fixed a few incorrect tests that were using == to compare strings.~~
+
+*11/6/16
+* ~~BookCipher triple generation broken, later fixed but still generated incorrect output.  Now appears 100% functional (thank you Joseph)~~
 
 *11/7/16*
 * Message refresh in Android app constantly pulls focus to the newest item in the message list (makes it impossible to scroll up very far).
