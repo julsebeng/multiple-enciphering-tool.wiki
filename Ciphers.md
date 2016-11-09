@@ -18,19 +18,9 @@ Generalization of Rot13, but allows for any integer value instead of 13.  Note: 
 ***
 
 ####Substitution
-The classic newspaper puzzle, one letter is mapped to another is a seemingly random pattern, ex. a->g, b->z, c->k, etc.  Current implementation operates on alphabetic characters only, preserves capitalization (upper and lower case have same mapping rules) and simply echos all other input.
+The classic newspaper puzzle, one letter is mapped to another is a seemingly random pattern, ex. a->g, b->z, c->k, etc.  Current implementation operates on alpha-numeric characters, preserves capitalization (upper and lower case have same mapping rules) and simply echos all other input.  You must provide the key which is a string that is a permutation of abc...wxyz0123456789, where each index of the key maps to the letter in the same index of the aforementioned string.
 
 ***
 
-####XOR
-A simple XOR cipher that is a type of additive cypher. A string of text can by encrypted by applying the bitwise XOR operator to every character using that given key. To decrypt the output, merely reapplying the XOR function with the key will remove the cipher.
-
-***
-
-####Vigenère
-Using a 26x26 alphabetic table with (A,A) at the top left and (Z,Z) at bottom right. Take a keyword and repeat it until it is the same length as the message to encrypt. Columns correspond to the original message, rows to the key. The letter identified by the intersection becomes the encrypted version. To decrypt, take keyword and compare to the cipher text, reverse engineering the message.
-
-***
-
-####Transposition
-Plaintext characters shifted according to some pattern to form cipher sequence. Example: in a "railfence" cipher, letters of the plaintext are written alternating between rows and the rows are then read sequentially to give the cipher.
+####Book
+A text file (in utf-8 encoding) is given as the key, and a string of comma separated numbers is produced that represent the page, line, and column that the desired letter is first found on.  Here we treat a page as consisting of 100, 80 character long lines.  Example hello -> 1,8,34,2,4,18,1,12,2,1,12,2,3,9,18
