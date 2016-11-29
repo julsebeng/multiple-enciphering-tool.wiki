@@ -56,11 +56,6 @@ Each meeting we will decide on which user stories to work on, and what tasks mus
 | Incorporate enciphering library | Y |
 | Implement file system access functionality | N/A |
 
-####~As a user, I can arrange my own cipher sequences to use with my messages.~
-
-
-####~As a user, I can exchange my cipher sequences with other people, or use theirs.~
-
 ####As a user, I can send a receive messages.
 | Tasks | Completed? |
 |---|---|
