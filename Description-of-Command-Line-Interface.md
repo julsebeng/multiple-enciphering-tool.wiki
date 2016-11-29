@@ -1,4 +1,4 @@
-Labyrinthine CLI will be implemented as 2 thin clients to library procedures with the following behaviors, and matching the following examples. The Java interpreter must be invoked with `java` for the code to execute. 
+The Java interpreter must be invoked with `java` for the code to execute. 
 ***
 Example 1, use the cipher sequence stored in red.cyph (in local directory) to encode standard input and print to standard output (which are both redirected)
 
@@ -19,7 +19,3 @@ Example 2, use the cipher sequence stored in blue.cyph, a file in the cipher seq
            -L <cypth_library_path> // override default library directory
        
        only one of -f or -F is allowed, encode and decode can be shortened to enc or dec respectively
-
-    lb_admin --install <cyph_file_path>  // copy .cyph file from the path into the currently used Library
-             --get <cyph_file_name>  // copy .cyph file from the currently used Library into the current directory
-             --remove <cyph_file_name> // delete the .cyph file from the current Library directory
