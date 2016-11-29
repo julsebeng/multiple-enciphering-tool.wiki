@@ -31,7 +31,7 @@ Each meeting we will decide on which user stories to work on, and what tasks mus
 -
 #Android
 
-####As a user, I can load text files and encipher and decipher messages.
+>As a user, I can load text files and encipher and decipher messages.
 
 | Tasks | Completed? |
 |---|---|
@@ -39,7 +39,7 @@ Each meeting we will decide on which user stories to work on, and what tasks mus
 | Incorporate enciphering library | Y |
 | Implement cipher activity | Y |
 
-####As a user, I can send and receive enciphered messages from other users.
+>As a user, I can send and receive enciphered messages from other users.
 
 | Tasks | Completed? |
 |---|---|
@@ -48,7 +48,7 @@ Each meeting we will decide on which user stories to work on, and what tasks mus
 | Incorporate enciphering library | Y |
 | TBD, email? chat? | Y |
 
-####As a user, I can decipher messages sent to me.
+>As a user, I can decipher messages sent to me.
 
 | Tasks | Completed? |
 |---|---|
@@ -56,7 +56,7 @@ Each meeting we will decide on which user stories to work on, and what tasks mus
 | Incorporate enciphering library | Y |
 | Implement file system access functionality | N/A |
 
-####As a user, I can send a receive messages.
+>As a user, I can send a receive messages.
 | Tasks | Completed? |
 |---|---|
 | Text can be pulled from a TextView | Y |
@@ -65,14 +65,14 @@ Each meeting we will decide on which user stories to work on, and what tasks mus
 | Messages from the server can be displayed on the device | Y |
 
 
-####As a user, I can create a new Labyrinthine account.
+>As a user, I can create a new Labyrinthine account.
 | Tasks | Completed? |
 |-------|------------|
 | Create login Activity | Y          |
 | If user doesn't exist, prompt to create a new account| Y          |
 | When a new account is created, that user should be logged in automatically | Y |
 
-####As a user, I can log in to my Labyrinthine account.
+>As a user, I can log in to my Labyrinthine account.
 
 | Tasks | Completed? |
 |-------|------------|
@@ -80,7 +80,7 @@ Each meeting we will decide on which user stories to work on, and what tasks mus
 | Attempt to log user in when the app starts | Y          |
 | tell the user they've entered incorrect credentials   | Y |
 
-####As a user, I can have multiple chats running at once.
+>As a user, I can have multiple chats running at once.
 
 | Tasks | Completed? |
 |-------|------------|
