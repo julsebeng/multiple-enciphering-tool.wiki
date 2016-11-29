@@ -25,7 +25,7 @@ Each meeting we will decide on which user stories to work on, and what tasks mus
 | Tasks | Completed? |
 |-------|------------|
 | If library doesn't exist, handle that | N          |
-| CLI must properly default to a location, OS-independently | N          |
+| CLI must properly default to a location, OS-independently | N/A          |
 | Encode/decode should work exactly the same as with the default library location | N          |
 
 -
@@ -35,8 +35,8 @@ Each meeting we will decide on which user stories to work on, and what tasks mus
 
 | Tasks | Completed? |
 |---|---|
-| Implement file system access functionality | N |
-| Incorporate enciphering library | N |
+| Implement file system access functionality | N/A |
+| Incorporate enciphering library | Y |
 | Implement cipher activity | Y |
 
 ####As a user, I can send and receive enciphered messages from other users.
@@ -45,28 +45,21 @@ Each meeting we will decide on which user stories to work on, and what tasks mus
 |---|---|
 | Implement encipher/decipher activities | Y |
 | Implement cipher activity | Y |
-| Incorporate enciphering library | N |
-| TBD, email? chat? | N |
+| Incorporate enciphering library | Y |
+| TBD, email? chat? | Y |
 
 ####As a user, I can decipher messages sent to me.
 
 | Tasks | Completed? |
 |---|---|
 | Core chat system in place | Y |
-| Incorporate enciphering library | N |
-| Implement file system access functionality | N |
+| Incorporate enciphering library | Y |
+| Implement file system access functionality | N/A |
 
-####As a user, I can arrange my own cipher sequences to use with my messages.
+####~As a user, I can arrange my own cipher sequences to use with my messages.~
 
-| Tasks | Completed? |
-|---|---|
-| Implement cipher activity | Partly, still need to output to .cyph file |
 
-####As a user, I can exchange my cipher sequences with other people, or use theirs.
-
-| Tasks | Completed? |
-|---|---|
-| Implement cipher activity | Same as above |
+####~As a user, I can exchange my cipher sequences with other people, or use theirs.~
 
 ####As a user, I can send a receive messages.
 | Tasks | Completed? |
@@ -81,21 +74,21 @@ Each meeting we will decide on which user stories to work on, and what tasks mus
 | Tasks | Completed? |
 |-------|------------|
 | Create login Activity | Y          |
-| If user doesn't exist, prompt to create a new account| N          |
-| When a new account is created, that user should be logged in automatically | N |
+| If user doesn't exist, prompt to create a new account| Y          |
+| When a new account is created, that user should be logged in automatically | Y |
 
 ####As a user, I can log in to my Labyrinthine account.
 
 | Tasks | Completed? |
 |-------|------------|
 | Create login Activity| Y          |
-| Attempt to log user in when the app starts | N          |
-| tell the user they've entered incorrect credentials   | N |
+| Attempt to log user in when the app starts | Y          |
+| tell the user they've entered incorrect credentials   | Y |
 
 ####As a user, I can have multiple chats running at once.
 
 | Tasks | Completed? |
 |-------|------------|
-| Create Navigation Drawer with an embedded ListView to hold chats | N          |
-| Run a query to populate chats a user is in | N          |
-| When the user clicks a chat, close the drawer and load different messages | N |
+| Create Navigation Drawer with an embedded ListView to hold chats | Y          |
+| Run a query to populate chats a user is in | Y          |
+| When the user clicks a chat, close the drawer and load different messages | Y |
