@@ -33,5 +33,5 @@ Document any bugs here, no matter how mundane.
 * Message refresh in Android app constantly pulls focus to the newest item in the message list (makes it impossible to scroll up very far).
 
 *11/29/16*
-* Messages no longer refreshing automatically.
+* ~~Messages no longer refreshing automatically.~~
 * Messages from the chat creator are not deciphered to the partner.
