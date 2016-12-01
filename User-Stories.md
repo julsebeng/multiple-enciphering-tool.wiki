@@ -20,6 +20,6 @@
 * ~~As a user, I can log in to my Labyrinthine account.~~
 * ~~As a user, I can send and receive messages.~~
 * ~~As a user, I can have multiple chats running at once.~~
-* As a user, I can receive push notifications for my chats.
 * ~~As a user, I can browse the filesystem of my device.~~
 * ~~As a user, I can create a new chat and add people to it.~~
+* ~~As a user, I can view other enciphered chats, but I cannot interact with them.~~
