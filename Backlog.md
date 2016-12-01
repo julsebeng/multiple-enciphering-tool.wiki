@@ -62,7 +62,7 @@ Each meeting we will decide on which user stories to work on, and what tasks mus
 
 -
 
->As a user, I can send a receive messages.
+>As a user, I can send and receive messages.
 
 | Tasks | Completed? |
 |---|---|
